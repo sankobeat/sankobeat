@@ -35,13 +35,76 @@ I have been building production websites and web apps since 2023, end to end: da
 </tr>
 </table>
 
-## ⚡ Things I have built
+## 🚀 Featured work
 
-- 📄 A PDF import pipeline: AWS Textract reads uploaded documents page by page and the app turns them into structured content
-- 🤖 AI-assisted features on AWS Bedrock, with guardrails that keep sensitive records safe
-- 📜 A platform-wide activity log: who did what, where and when, across every module
-- 🔐 Roles and permissions, document versioning and server-side PDF generation
-- 🔌 Integrations with multiple hotel Property Management Systems
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 PDF import with OCR
+Upload a standards document and AWS Textract reads it page by page. The app turns it into structured content that users review before saving.
+
+![AWS Textract](https://img.shields.io/badge/AWS%20Textract-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI assistants
+AI features that write, review and suggest content, built on AWS Bedrock, with guardrails so the AI can never change the audit trail.
+
+![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📜 Activity log
+Who did what, where and when, across every module of the platform, with filters to find any change quickly.
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Roles and permissions
+A super admin model with safe grant and revoke rules, so nobody can lock themselves or the platform out.
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![CQRS](https://img.shields.io/badge/CQRS-7F00FF?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗂️ Versioning and PDF export
+Approved document versions are frozen as snapshots, and the server generates print-ready PDFs from them.
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏨 Hotel PMS integrations
+At Keyu: hotels manage guest reservation changes in one place, synced with many Property Management Systems.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
