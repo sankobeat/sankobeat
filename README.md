@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/sankobeat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+production+web+apps+since+2023;React+%E2%80%A2+TypeScript+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+AWS;213+merged+pull+requests+on+an+enterprise+platform;Websites%2C+web+apps%2C+APIs+and+AI+features" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+production+web+apps+since+2023;React+%E2%80%A2+TypeScript+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+AWS;31%25+of+all+commits+on+an+enterprise+platform;213+merged+pull+requests+since+2025;Websites%2C+web+apps%2C+APIs+and+AI+features" alt="Typing intro" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 I have been building production websites and web apps since 2023, end to end: database, API, UI and tests.
 
-- 🏢 **Now:** full-stack developer on an enterprise compliance and audit platform, in a team where every change is code-reviewed. 213 merged pull requests, 2,000+ commits and 63 database migrations since February 2025.
+- 🏢 **Now:** full-stack developer on an enterprise compliance and audit platform, in a team where every change is code-reviewed. Since February 2025 I am the team's second-biggest contributor, with 31% of all commits, and touched 90 of the platform's 125 backend modules.
 - 🏨 **Before:** full-stack developer at Keyu, a hospitality platform that lets hotels manage guest reservation changes across many Property Management Systems.
 - 🧩 I read the existing code first and follow its conventions, so my work looks like it was always part of the codebase.
 
@@ -32,6 +32,25 @@ I have been building production websites and web apps since 2023, end to end: da
 <td width="42%" align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
 </td>
+</tr>
+</table>
+
+## 📈 Impact in numbers
+
+<sub>Enterprise compliance platform, February 2025 to today. Counted from the git history.</sub>
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>213</h2>merged pull requests<br><sub>22% of the whole team's</sub></td>
+<td align="center" width="25%"><h2>2,400+</h2>commits<br><sub>31% of all commits</sub></td>
+<td align="center" width="25%"><h2>72%</h2>of backend modules<br><sub>90 of 125 touched</sub></td>
+<td align="center" width="25%"><h2>226</h2>issues closed</td>
+</tr>
+<tr>
+<td align="center"><h2>439</h2>React components<br><sub>and pages</sub></td>
+<td align="center"><h2>239</h2>API commands and queries</td>
+<td align="center"><h2>229</h2>test files<br><sub>unit and end-to-end</sub></td>
+<td align="center"><h2>65</h2>database migrations<br><sub>on a live production database</sub></td>
 </tr>
 </table>
 
